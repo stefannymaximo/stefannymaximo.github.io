@@ -1,8 +1,8 @@
 :root {
-  --fundo: #f7f1e7;
+  --fundo: #ffffff;
   --tinta: #2c2019;
   --suave: #6b5949;
-  --linha: #ddd0bd;
+  --linha: #e6ddd3;
   --marrom: #6f4a31;
   --lateral: clamp(1.25rem, 5vw, 4rem);
 }
