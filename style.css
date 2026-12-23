@@ -84,6 +84,15 @@ dt { font-weight: 600; }
 .prosa { max-width: 40rem; font-size: 1.25rem; line-height: 1.55; }
 .prosa p + p { margin-top: 1rem; }
 
+/* Experiência e formação */
+.lista { margin: 0; padding: 0; list-style: none; }
+.lista li { max-width: 42rem; }
+.lista li + li { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--linha); }
+.lista h3 { font-size: 1.25rem; letter-spacing: -.01em; }
+.lista .nota { margin-top: .15rem; }
+.lista .nota + p { margin-top: .6rem; }
+.projetos { padding-top: clamp(2rem, 5vw, 4rem); }
+
 /* Contato */
 .contato { margin-top: 2rem; padding-block: clamp(3rem, 7vw, 5.5rem); background: #3d2a1e; color: #fff; }
 .contato a { color: #fff; }
