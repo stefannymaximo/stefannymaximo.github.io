@@ -78,8 +78,8 @@ h4 { font-size: 1.0625rem; line-height: 1.6; font-weight: 650; color: var(--marr
 /* Tecnologias e Sobre mim */
 .dupla { display: grid; grid-template-columns: 1fr 2fr; gap: 1.5rem 2rem; padding-block: clamp(3rem, 6vw, 5rem); }
 .dupla::before { content: ""; grid-column: 1 / -1; border-top: 1px solid var(--linha); margin-bottom: clamp(1.5rem, 4vw, 3rem); }
-dl { margin-top: 1.25rem; }
 dl div { display: grid; grid-template-columns: 13rem 1fr; gap: .1rem 1.5rem; padding-block: .8rem; border-top: 1px solid var(--linha); }
+dl div:first-child { padding-top: 0; border-top: 0; }
 dt { font-weight: 600; }
 .prosa { max-width: 40rem; font-size: 1.25rem; line-height: 1.55; }
 .prosa p + p { margin-top: 1rem; }
@@ -91,6 +91,8 @@ dt { font-weight: 600; }
 .lista h3 { font-size: 1.25rem; letter-spacing: -.01em; }
 .lista .nota { margin-top: .15rem; }
 .lista .nota + p { margin-top: .6rem; }
+.lista .stack { margin-top: .6rem; color: var(--suave); }
+.stack strong { font-weight: 600; color: var(--marrom); }
 .projetos { padding-top: clamp(2rem, 5vw, 4rem); }
 
 /* Contato */
